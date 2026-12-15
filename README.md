@@ -1,12 +1,13 @@
 ### evanavas.dev
 # `KAGGLE LEARNING LAB` · Laboratorio de Datos e IA
 
+![Kaggle](https://img.shields.io/badge/Kaggle-1A1A1A?style=for-the-badge&logo=kaggle&logoColor=F5A623)
 ![Python](https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=F5A623)
 ![Pandas](https://img.shields.io/badge/Pandas-1A1A1A?style=for-the-badge&logo=pandas&logoColor=F5A623)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-1A1A1A?style=for-the-badge&logo=plotly&logoColor=F5A623)
 ![Seaborn](https://img.shields.io/badge/Seaborn-1A1A1A?style=for-the-badge&logo=python&logoColor=F5A623)
 ![Jupyter](https://img.shields.io/badge/Jupyter-1A1A1A?style=for-the-badge&logo=jupyter&logoColor=F5A623)
-![Kaggle](https://img.shields.io/badge/Kaggle-1A1A1A?style=for-the-badge&logo=kaggle&logoColor=F5A623)
+
 
 *Haciendo visible lo invisible.*
 
